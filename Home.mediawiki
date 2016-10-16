@@ -1,7 +1,7 @@
 
 
 
-## Blogposts about dirsearch:
+# Blogposts about dirsearch:
 *[http://infosectoughguy.blogspot.co.za/2016/10/lazy-directory-searching-for-pentesters.html Lazy Directory Searching for Pentesters Diresearch]
 *[https://shubs.io/exploiting-url-shortners-to-discover-sensitive-resources-2/ Abusing URL Shortners to discover sensitive resources or assets]
 
