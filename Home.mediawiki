@@ -3,9 +3,8 @@
 
 # Blogposts about dirsearch:
 *[http://infosectoughguy.blogspot.co.za/2016/10/lazy-directory-searching-for-pentesters.html Lazy Directory Searching for Pentesters Diresearch]
-*[https://shubs.io/exploiting-url-shortners-to-discover-sensitive-resources-2/ Abusing URL Shortners to discover sensitive resources or assets]
-
-
-
-
+*[https://shubs.io/exploiting-url-shortners-to-discover-sensitive-resources-2/ Abusing URL Shortners to discover sensitive resources or assets] 
+*[https://secure.wphackedhelp.com/blog/best-wordpress-security-services/ How to Choose Best WordPress Security Services?] 
+*[https://secure.wphackedhelp.com/blog/wordpress-htaccess-hacked-exploit-cleanup/ WordPress .htaccess hacked – Cleanup & Prevent .htaccess Attack]
+*[https://secure.wphackedhelp.com/blog/wordpress-ddos-attack/ WordPress DDoS Attack – Tips To Protect & Secure Your Website]
 
