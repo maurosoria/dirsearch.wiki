@@ -2,9 +2,9 @@
 
 
 # Blogposts about dirsearch:
-*[http://infosectoughguy.blogspot.co.za/2016/10/lazy-directory-searching-for-pentesters.html Lazy Directory Searching for Pentesters Diresearch]
+*[http://infosectoughguy.blogspot.co.za/2016/10/lazy-directory-searching-for-pentesters.html Lazy Directory Searching for Pentesters with Dirsearch]
 *[https://shubs.io/exploiting-url-shortners-to-discover-sensitive-resources-2/ Abusing URL Shortners to discover sensitive resources or assets] 
-*[https://secure.wphackedhelp.com/blog/best-wordpress-security-services/ How to Choose Best WordPress Security Services?] 
-*[https://secure.wphackedhelp.com/blog/wordpress-htaccess-hacked-exploit-cleanup/ WordPress .htaccess hacked – Cleanup & Prevent .htaccess Attack]
-*[https://secure.wphackedhelp.com/blog/wordpress-ddos-attack/ WordPress DDoS Attack – Tips To Protect & Secure Your Website]
-
+*[https://medium.com/@irfaanshakeel/dirsearch-to-find-hidden-web-directories-d0357fbe47b0 Dirsearch to find Hidden Web Directories]
+*[https://null-byte.wonderhowto.com/how-to/find-hidden-web-directories-with-dirsearch-0201615/ Find Hidden Web Directories with Dirsearch]
+*[https://www.darknet.org.uk/2017/10/dirsearch-website-directory-scanner-files-structure/ Website Directory Scanner For Files & Structure]
+*[https://www.kalilinux.in/2018/12/dirsearch.html DirSearch - A Web Path Scanner]
