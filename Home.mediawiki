@@ -8,3 +8,4 @@
 *[https://null-byte.wonderhowto.com/how-to/find-hidden-web-directories-with-dirsearch-0201615/ Find Hidden Web Directories with Dirsearch]
 *[https://www.darknet.org.uk/2017/10/dirsearch-website-directory-scanner-files-structure/ Website Directory Scanner For Files & Structure]
 *[https://www.kalilinux.in/2018/12/dirsearch.html DirSearch - A Web Path Scanner]
+*[https://upadhyayraj.medium.com/brute-force-directories-and-files-in-webservers-using-dirsearch-613e4a7fa8d5 Brute force directories and files in webservers using dirsearch]
